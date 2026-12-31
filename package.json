@@ -1,10 +1,18 @@
 {
   "name": "taiwanlex-acceptance-desk",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Audit Taiwan Traditional Chinese (zh-TW) notes for mainland terms, apply Taiwan fixes, and look up idiom glosses offline.",
   "main": "main.js",
   "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
     "test": "node test.js"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "esbuild": "^0.24.0",
+    "obsidian": "latest",
+    "typescript": "^5.0.0"
+  }
 }
