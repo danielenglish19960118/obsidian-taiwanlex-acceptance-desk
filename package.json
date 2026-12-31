@@ -1,0 +1,10 @@
+{
+  "name": "taiwanlex-acceptance-desk",
+  "version": "1.0.0",
+  "description": "Audit Taiwan Traditional Chinese (zh-TW) notes for mainland terms, apply Taiwan fixes, and look up idiom glosses offline.",
+  "main": "main.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "license": "MIT"
+}
