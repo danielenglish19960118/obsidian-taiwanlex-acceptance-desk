@@ -1,8 +1,8 @@
 {
 	"id": "taiwanlex-acceptance-desk",
 	"name": "TaiwanLex Acceptance Desk",
-	"version": "1.0.2",
-	"minAppVersion": "1.5.0",
+	"version": "1.0.3",
+	"minAppVersion": "1.7.2",
 	"description": "Audit Taiwan Traditional Chinese (zh-TW) notes for mainland terms, apply Taiwan fixes, and look up idiom glosses offline.",
 	"author": "Chenghan Yang",
 	"authorUrl": "https://danielverse87.gumroad.com",
